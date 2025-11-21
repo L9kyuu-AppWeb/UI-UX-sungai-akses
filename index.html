@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sungai Akses - Navigasi Sungai Banjarmasin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-sky-400 via-cyan-500 to-blue-600 min-h-screen flex items-center justify-center">
+    <div class="max-w-md w-full px-6">
+        <!-- Logo & Icon -->
+        <div class="text-center mb-8 fade-in">
+            <div class="bg-white rounded-full w-32 h-32 mx-auto mb-6 shadow-2xl flex items-center justify-center float-animation">
+                <svg class="w-20 h-20 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"></path>
+                </svg>
+            </div>
+            
+            <h1 class="text-4xl font-bold text-white mb-3">Sungai Akses</h1>
+            <p class="text-white/90 text-lg">Navigasi Sungai Banjarmasin untuk Semua</p>
+        </div>
+
+        <!-- Features Preview -->
+        <div class="bg-white/10 backdrop-blur-md rounded-3xl p-6 mb-8 fade-in" style="animation-delay: 0.2s;">
+            <div class="space-y-4">
+                <div class="flex items-center gap-4">
+                    <div class="bg-white rounded-full p-3">
+                        <svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-white">
+                        <p class="font-semibold">Jadwal Klotok Real-time</p>
+                        <p class="text-sm text-white/80">Cek keberangkatan perahu</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="bg-white rounded-full p-3">
+                        <svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-white">
+                        <p class="font-semibold">Dermaga Terdekat</p>
+                        <p class="text-sm text-white/80">Temukan lokasi dermaga</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="bg-white rounded-full p-3">
+                        <svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path>
+                        </svg>
+                    </div>
+                    <div class="text-white">
+                        <p class="font-semibold">Notifikasi Kondisi Sungai</p>
+                        <p class="text-sm text-white/80">Info banjir & cuaca</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="bg-white rounded-full p-3">
+                        <svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-white">
+                        <p class="font-semibold">Aksesibilitas Penuh</p>
+                        <p class="text-sm text-white/80">Ramah lansia & low vision</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Button -->
+        <div class="fade-in" style="animation-delay: 0.4s;">
+            <a href="home.html" class="block w-full bg-white text-sky-600 text-center py-4 rounded-2xl font-bold text-lg shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all">
+                Mulai Sekarang
+            </a>
+            
+            <p class="text-center text-white/80 text-sm mt-4">
+                Aplikasi gratis untuk semua warga Banjarmasin
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Auto redirect after 3 seconds (optional)
+        // setTimeout(() => {
+        //     window.location.href = 'home.html';
+        // }, 3000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Dermaga - Sungai Akses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- Header with Image -->
+    <div class="relative">
+        <div class="h-56 bg-gradient-to-br from-sky-400 via-cyan-500 to-blue-500 relative overflow-hidden">
+            <!-- Decorative waves -->
+            <div class="absolute bottom-0 left-0 right-0">
+                <svg viewBox="0 0 1440 120" class="w-full">
+                    <path fill="white" fill-opacity="0.3" d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,64C960,75,1056,85,1152,80C1248,75,1344,53,1392,42.7L1440,32L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+                </svg>
+            </div>
+        </div>
+        
+        <!-- Back & Favorite Buttons -->
+        <a href="transportasi.html" class="absolute top-6 left-6 bg-white/90 backdrop-blur-sm text-gray-800 p-2.5 rounded-full shadow-lg hover:bg-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+            </svg>
+        </a>
+        <button class="absolute top-6 right-6 bg-white/90 backdrop-blur-sm text-gray-800 p-2.5 rounded-full shadow-lg hover:bg-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="px-6 -mt-12 relative z-10">
+        <!-- Dermaga Info Card -->
+        <div class="bg-white rounded-3xl shadow-xl p-6 mb-6">
+            <div class="flex items-start gap-4 mb-5">
+                <div class="bg-gradient-to-br from-sky-400 to-cyan-500 rounded-2xl p-4 shadow-lg">
+                    <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                    </svg>
+                </div>
+                <div class="flex-1">
+                    <h1 class="text-2xl font-bold text-gray-800 mb-2">Dermaga Kuin</h1>
+                    <p class="text-gray-600 mb-3 text-sm leading-relaxed">Jl. Kuin Selatan No.12, Banjarmasin Selatan</p>
+                    <span class="inline-flex items-center gap-1.5 bg-green-100 text-green-700 text-sm font-semibold px-3 py-1.5 rounded-full">
+                        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                        Beroperasi Normal
+                    </span>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-3 gap-4 pt-5 border-t border-gray-100">
+                <div class="text-center">
+                    <div class="bg-sky-50 rounded-xl p-3 mb-2">
+                        <svg class="w-6 h-6 text-sky-600 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-2xl font-bold text-gray-800">6</div>
+                    <div class="text-xs text-gray-500 mt-1">Klotok Aktif</div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-cyan-50 rounded-xl p-3 mb-2">
+                        <svg class="w-6 h-6 text-cyan-600 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-2xl font-bold text-gray-800">1.2</div>
+                    <div class="text-xs text-gray-500 mt-1">KM</div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-purple-50 rounded-xl p-3 mb-2">
+                        <svg class="w-6 h-6 text-purple-600 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-2xl font-bold text-gray-800">15</div>
+                    <div class="text-xs text-gray-500 mt-1">Menit</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="grid grid-cols-2 gap-3 mb-6">
+            <button class="bg-gradient-to-r from-sky-500 to-cyan-500 text-white rounded-2xl py-4 font-bold flex items-center justify-center gap-2 shadow-lg hover:shadow-xl transition transform active:scale-95">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
+                </svg>
+                Buka Rute
+            </button>
+            <button class="bg-white text-gray-700 border-2 border-gray-200 rounded-2xl py-4 font-bold flex items-center justify-center gap-2 shadow-md hover:border-sky-500 hover:text-sky-600 transition transform active:scale-95">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                </svg>
+                Hubungi
+            </button>
+        </div>
+
+        <!-- Next Departure - Featured -->
+        <div class="mb-6">
+            <h2 class="font-bold text-lg text-gray-800 mb-3 flex items-center gap-2">
+                <span class="bg-sky-100 text-sky-600 p-1.5 rounded-lg">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                </span>
+                Keberangkatan Selanjutnya
+            </h2>
+            
+            <div class="bg-gradient-to-br from-sky-500 to-cyan-600 text-white rounded-3xl p-6 shadow-xl">
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <p class="text-sm opacity-90 mb-2">Berangkat dalam</p>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-5xl font-bold">12</span>
+                            <span class="text-xl font-semibold opacity-90">menit</span>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-sm opacity-90 mb-2">Waktu</p>
+                        <p class="text-4xl font-bold">08:30</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-4">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                            <span class="font-semibold">8 dari 12 kursi tersedia</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm opacity-90">Tarif per orang</span>
+                        <span class="text-2xl font-bold">Rp 5.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Schedule List -->
+        <div class="mb-6">
+            <h2 class="font-bold text-lg text-gray-800 mb-3">Jadwal Hari Ini</h2>
+            
+            <div class="space-y-3">
+                <!-- Schedule Item 1 -->
+                <div class="bg-white rounded-2xl p-4 shadow-md border border-gray-100 hover:shadow-lg transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="text-center">
+                                <p class="text-3xl font-bold text-gray-800">09:00</p>
+                                <p class="text-xs text-gray-500 mt-1">45 menit lagi</p>
+                            </div>
+                            <div class="h-12 w-px bg-gray-200"></div>
+                            <div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600 mb-1">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                    <span>12 kursi tersedia</span>
+                                </div>
+                                <p class="font-bold text-gray-800">Rp 5.000</p>
+                            </div>
+                        </div>
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Schedule Item 2 -->
+                <div class="bg-white rounded-2xl p-4 shadow-md border border-gray-100 hover:shadow-lg transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="text-center">
+                                <p class="text-3xl font-bold text-gray-800">09:30</p>
+                                <p class="text-xs text-gray-500 mt-1">1 jam 15 mnt</p>
+                            </div>
+                            <div class="h-12 w-px bg-gray-200"></div>
+                            <div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600 mb-1">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                    <span>10 kursi tersedia</span>
+                                </div>
+                                <p class="font-bold text-gray-800">Rp 5.000</p>
+                            </div>
+                        </div>
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Schedule Item 3 -->
+                <div class="bg-white rounded-2xl p-4 shadow-md border border-gray-100 hover:shadow-lg transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <div class="text-center">
+                                <p class="text-3xl font-bold text-gray-800">10:00</p>
+                                <p class="text-xs text-gray-500 mt-1">1 jam 45 mnt</p>
+                            </div>
+                            <div class="h-12 w-px bg-gray-200"></div>
+                            <div>
+                                <div class="flex items-center gap-2 text-sm text-gray-600 mb-1">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                    <span>12 kursi tersedia</span>
+                                </div>
+                                <p class="font-bold text-gray-800">Rp 5.000</p>
+                            </div>
+                        </div>
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <button class="w-full mt-4 py-3.5 bg-gray-50 border-2 border-dashed border-gray-300 rounded-2xl text-gray-600 font-semibold hover:border-sky-500 hover:text-sky-600 hover:bg-sky-50 transition">
+                Lihat Jadwal Lengkap
+            </button>
+        </div>
+
+        <!-- Info Section -->
+        <div class="mb-6">
+            <h2 class="font-bold text-lg text-gray-800 mb-3">Informasi Dermaga</h2>
+            
+            <div class="bg-white rounded-3xl p-5 shadow-md space-y-4">
+                <div class="flex items-start gap-4">
+                    <div class="bg-sky-100 rounded-xl p-3 flex-shrink-0">
+                        <svg class="w-6 h-6 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-bold text-gray-800 mb-1">Jam Operasional</p>
+                        <p class="text-sm text-gray-600">06:00 - 18:00 WIB (Setiap Hari)</p>
+                    </div>
+                </div>
+
+                <div class="h-px bg-gray-100"></div>
+
+                <div class="flex items-start gap-4">
+                    <div class="bg-green-100 rounded-xl p-3 flex-shrink-0">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-bold text-gray-800 mb-1">Tarif</p>
+                        <p class="text-sm text-gray-600">Rp 5.000/orang • Rp 2.500 (Anak-anak)</p>
+                    </div>
+                </div>
+
+                <div class="h-px bg-gray-100"></div>
+
+                <div class="flex items-start gap-4">
+                    <div class="bg-purple-100 rounded-xl p-3 flex-shrink-0">
+                        <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-bold text-gray-800 mb-1">Fasilitas</p>
+                        <p class="text-sm text-gray-600">Jaket Pelampung • Kursi Aman • Area Tunggu</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reviews -->
+        <div class="mb-20">
+            <div class="flex items-center justify-between mb-3">
+                <h2 class="font-bold text-lg text-gray-800">Ulasan Penumpang</h2>
+                <button class="text-sm text-sky-600 font-semibold">Lihat Semua</button>
+            </div>
+            
+            <div class="space-y-3">
+                <div class="bg-white rounded-2xl p-5 shadow-md">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-12 h-12 bg-gradient-to-br from-sky-400 to-cyan-500 rounded-full flex items-center justify-center shadow-lg">
+                            <span class="text-white font-bold text-lg">AS</span>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-gray-800">Ahmad Syarif</p>
+                            <div class="flex items-center gap-1">
+                                <span class="text-yellow-400">★★★★★</span>
+                                <span class="text-xs text-gray-500 ml-1">5.0</span>
+                            </div>
+                        </div>
+                        <span class="text-xs text-gray-400">2 hari lalu</span>
+                    </div>
+                    <p class="text-sm text-gray-600 leading-relaxed">Dermaga yang bersih dan tertata rapi. Jadwal klotok selalu tepat waktu! Sangat membantu untuk mobilitas warga.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 shadow-md">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-12 h-12 bg-gradient-to-br from-pink-400 to-rose-500 rounded-full flex items-center justify-center shadow-lg">
+                            <span class="text-white font-bold text-lg">SM</span>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-gray-800">Siti Maryam</p>
+                            <div class="flex items-center gap-1">
+                                <span class="text-yellow-400">★★★★☆</span>
+                                <span class="text-xs text-gray-500 ml-1">4.0</span>
+                            </div>
+                        </div>
+                        <span class="text-xs text-gray-400">5 hari lalu</span>
+                    </div>
+                    <p class="text-sm text-gray-600 leading-relaxed">Lokasi strategis dan mudah diakses. Petugas ramah membantu lansia.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
